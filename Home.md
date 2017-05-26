@@ -46,3 +46,25 @@ Takes a hex based web color and returns a java Color object. Returns a 'black' c
     color = colorUtil.hexToColor("FF0000");         // Hex
     color2 = colorUtil.hexToColor("FF0000", 100);   // Hex w/ Alpha
 <br>
+
+
+### hexToRGB(hexColor) - returns struct
+Converts a hex based color to a RGB representation.
+
+#### Arguments
+* **hexColor** - (string) Hex value representing a color.
+
+#### Usage
+    rgb = colorUtil.hexToRGB("FF0000");
+<br>
+
+
+### hexToRGBA(hexColor) - returns struct
+Converts a hex based color to a RGBA representation.
+
+#### Arguments
+* **hexColor** - (string) Hex value representing a color.
+
+#### Usage
+    rgba = colorUtil.hexToRGBA("FF0000");
+<br>
