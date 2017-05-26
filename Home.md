@@ -1,5 +1,7 @@
 **colorUtil**is a ColdFusion based utility component for converting hexadecimal based colors to RGB based colors and vice versa. The component provides easy methods for retrieving a Java Color (java.awt.Color) object based on RGB or hexadecimal representations. Below you will find a list of available methods and descriptions of what they do.
 
+Please keep in mind that **colorUtil** extends [hexUtil](https://github.com/dbudde/hexUtil/wiki#methods) and inherits it's [methods](https://github.com/dbudde/hexUtil/wiki#methods). Click on the links to see the list of methods inherited from [hexUtil](https://github.com/dbudde/hexUtil/wiki#methods).
+
 ## Methods
 
 ### argbToInteger(alpha, red, green, blue) - returns numeric
