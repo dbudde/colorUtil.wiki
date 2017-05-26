@@ -129,3 +129,5 @@ Converts RGB values to a hex color value.
 #### Usage
     hexColor = colorUtil.rgbToHex(255, 0, 0);
 <br>
+
+## [hexUtil Methods](https://github.com/dbudde/hexUtil/wiki#methods)
