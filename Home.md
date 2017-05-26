@@ -33,3 +33,16 @@ Takes a hex color value or RGB and returns a Java color object. This method can 
     color3 = colorUtil.getColor(255, 0, 0);       // RGB
     color4 = colorUtil.getColor(255, 0, 0, 100);  // RGBA
 <br>
+
+
+### hexToColor(hexColor, alpha) - returns java.awt.Color
+Takes a hex based web color and returns a java Color object. Returns a 'black' color object if an invalid hex color is given. This method is called by the [getColor()](#getcolorhexcolor-or-getcolorred-green-blue---returns-javaawtcolor) method.
+
+#### Arguments
+* **hexColor** - (string) Hex value representing a color.
+* **alpha** - (numeric) Value representing the alpha level (opacity) of the color (0 - 255).
+
+#### Usage
+    color = colorUtil.hexToColor("FF0000");         // Hex
+    color2 = colorUtil.hexToColor("FF0000", 100);   // Hex w/ Alpha
+<br>
