@@ -9,3 +9,5 @@
 * [**rgbaToInteger**](#rgbatointegerred-green-blue-alpha---returns-numeric)
 * [**rgbToColor**](#rgbtocolorred-green-blue-alpha---returns-numeric)
 * [**rgbToHex**](#rgbtohexred-green-blue---returns-struct)
+
+### [hexUtil Methods](https://github.com/dbudde/hexUtil/wiki#methods)
