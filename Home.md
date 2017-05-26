@@ -12,8 +12,8 @@ Takes ARGB value and converts it to a single integer RGBA representation.
 * **blue** - (numeric / required) Value representing the blue level of the color (0 - 255).
 
 #### Usage
-    argb = colorUtil.argbToInteger(255, 255, 0, 0);
-    argb2 = colorUtil.argbToInteger(argumentCollection = colorUtil.hexToRGBA("FF0000"));
+    rgbaInt = colorUtil.argbToInteger(255, 255, 0, 0);
+    rgbaInt2 = colorUtil.argbToInteger(argumentCollection = colorUtil.hexToRGBA("FF0000"));
 <br>
 
 
@@ -67,4 +67,63 @@ Converts a hex based color to a RGBA representation.
 
 #### Usage
     rgba = colorUtil.hexToRGBA("FF0000");
+<br>
+
+
+### isHexColor(hexValue) - returns boolean
+Determines if a string is a web Hex value for a color.
+
+#### Arguments
+* **hexValue** - (string) A value to test to see if it is a hex based color.
+
+#### Usage
+    hexColor = "FF0000";
+    
+    if (colorUtil.isHexColor(hexColor))
+    {
+        color = colorUtil.getColor(hexColor);
+    }
+<br>
+
+
+### rgbaToInteger(red, green, blue, alpha) - returns numeric
+Takes RGBA value and converts it to a single integer RGBA representation.
+
+#### Arguments
+* **red** - (numeric / required) Value representing the red level of the color (0 - 255).
+* **green** - (numeric / required) Value representing the green level of the color (0 - 255).
+* **blue** - (numeric / required) Value representing the blue level of the color (0 - 255).
+* **alpha** - (numeric / required) Value representing the alpha level (opacity) of the color (0 - 255).
+
+#### Usage
+    rgbaInt = colorUtil.argbToInteger(255, 0, 0, 255);
+    rgbaInt2 = colorUtil.argbToInteger(argumentCollection = colorUtil.hexToRGBA("FF0000"));
+<br>
+
+
+### rgbToColor(red, green, blue, alpha) - returns numeric
+Converts RGB or RGBA to a Java color object.
+
+#### Arguments
+* **red** - (numeric / required) Value representing the red level of the color (0 - 255).
+* **green** - (numeric / required) Value representing the green level of the color (0 - 255).
+* **blue** - (numeric / required) Value representing the blue level of the color (0 - 255).
+* **alpha** - (numeric / required) Value representing the alpha level (opacity) of the color (0 - 255).
+
+#### Usage
+    color = colorUtil.rgbToColor(255, 0, 0);
+    color2 = colorUtil.rgbToColor(255, 0, 0, 100);
+<br>
+
+
+### rgbToHex(red, green, blue) - returns struct
+Converts RGB values to a hex color value.
+
+#### Arguments
+* **red** - (numeric / required) Value representing the red level of the color (0 - 255).
+* **green** - (numeric / required) Value representing the green level of the color (0 - 255).
+* **blue** - (numeric / required) Value representing the blue level of the color (0 - 255).
+
+#### Usage
+    hexColor = colorUtil.rgbToHex(255, 0, 0);
 <br>
